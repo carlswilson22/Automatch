@@ -32,7 +32,7 @@ Plataforma automotiva Fullstack que reúne **marketplace de compra e venda de ve
 | :--- | :--- | :--- |
 | **Backlog & Kanban** | Quadro Kanban PI 2, matriz de rastreabilidade, épicos e pendências | [BACKLOG.md](BACKLOG.md) |
 | **Estado Atual** | Limites reais, modo demonstração, integrações e exclusões vigentes | [docs/estado-atual.md](docs/estado-atual.md) |
-| **Doc. & Arquitetura v2.0** | Documento unificado v2.0 revisado e alinhado ao código real | [docs/documentacao-projeto-arquitetura-v2.md](docs/documentacao-projeto-arquitetura-v2.md) |
+| **Doc. & Arquitetura v2.0** | Documento unificado v2.0 revisado e alinhado ao código real | [Markdown](docs/documentacao-projeto-arquitetura-v2.md) / [PDF](docs/Automatch_Documentacao_Arquitetura.pdf) |
 | **Banco de Dados** | Entidades ORM (14 modelos), relacionamentos e migrações Alembic | [docs/DOCUMENTACAO_BANCO_DE_DADOS.md](docs/DOCUMENTACAO_BANCO_DE_DADOS.md) |
 | **Requisitos** | Matriz de requisitos funcionais e não funcionais | [docs/requisitos.md](docs/requisitos.md) |
 | **Arquitetura Técnica** | Diagramas Mermaid, fronteiras de acesso e ambientes | [docs/arquitetura.md](docs/arquitetura.md) |
